@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>مفاجأة خاصة</title>
+    <style>
+        body { font-family: sans-serif; background: #ffe6e6; text-align: center; padding: 50px 20px; }
+        .box { background: white; padding: 30px; border-radius: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); display: inline-block; max-width: 90%; }
+        input { padding: 10px; width: 80%; border: 2px solid #ffb3b3; border-radius: 20px; margin-bottom: 10px; text-align: center; }
+        button { background: #d63031; color: white; border: none; padding: 10px 20px; border-radius: 20px; cursor: pointer; }
+        img { max-width: 100%; border-radius: 10px; margin: 20px 0; }
+    </style>
+</head>
+<body>
+<div class="box">
+    <div id="lock">
+        <h2>🔒 المكان ده سري وخاص جداً</h2>
+        <input type="password" id="pass" placeholder="اكتب كلمة السر هنا...">
+        <br>
+        <button onclick="openSite()">دخول ❤️</button>
+    </div>
+    <div id="content" style="display:none;">
+        <h2>أهلاً بيكِ يا أغلى الناس ❤️</h2>
+        <img src="love.jpg">
+        <p>كل ثانية وأنتِ معايا هي أجمل لحظة في حياتي.. ربنا يخليكي ليا.</p>
+        <audio id="music" src="song.mp3" controls></audio>
+    </div>
+</div>
+<script>
+    function openSite() {
+        var p = document.getElementById("pass").value;
+        if(p === "1234") { 
+            document.getElementById("lock").style.display="none";
+            document.getElementById("content").style.display="block";
+        } else { alert("كلمة السر غلط يا جميل! ❌"); }
+    }
+</script>
+</body>
+</html>
